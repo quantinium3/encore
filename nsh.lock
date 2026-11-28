@@ -6,6 +6,14 @@
       "version": "0.1.0",
       "path": "ext/encore-native",
       "module": "encore-native"
+    },
+    {
+      "name": "nsh-longbridge",
+      "version": "0.1.0",
+      "source": "git+https://github.com/longbridge/nsh-longbridge",
+      "commit": "d54c3a1b6ce2620a7cee27c785d24cd0c689c66b",
+      "dir": "github.com/longbridge/nsh-longbridge/d54c3a1b6ce2",
+      "module": "nsh-longbridge"
     }
   ]
 }

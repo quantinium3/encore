@@ -6,6 +6,9 @@
   "dependencies": {
     "encore-native": {
       "path": "ext/encore-native"
+    },
+    "nsh-longbridge": {
+      "github": "longbridge/nsh-longbridge"
     }
   }
 }

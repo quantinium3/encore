@@ -1,3 +1,5 @@
+//! `Badge`: a pressable pill with a label. API: `docs/components/badge.md`.
+
 use nsh_base::theme;
 use nsh_core::prelude::*;
 

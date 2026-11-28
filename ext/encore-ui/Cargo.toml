@@ -1,0 +1,29 @@
+[package]
+name = "encore-ui"
+description = "encore's component library: its look on nsh/base's behavior, for its TSX and Rust."
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[lib]
+path = "src/lib.rs"
+
+# Keep the nsh-* versions at the `nsh` CLI's (`nsh --version`).
+[dependencies]
+nsh-core = "0.7.2"
+nsh-base = "0.7.2"
+
+# The headless engine the component tests in `tests/` mount components in.
+[dev-dependencies]
+nsh-engine = { version = "0.7.2", default-features = false }
+nsh-testing = { version = "0.7.2", default-features = false }
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+unreachable_pub = "warn"
+
+[lints.clippy]
+dbg_macro = "warn"

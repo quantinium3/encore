@@ -1,3 +1,5 @@
+//! `Counter`: a count kept in Rust.
+
 use nsh_core::prelude::*;
 
 /// A count kept in Rust.

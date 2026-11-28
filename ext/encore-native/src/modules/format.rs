@@ -1,3 +1,5 @@
+//! `Format`: text helpers.
+
 use nsh_core::prelude::*;
 
 /// Text helpers.

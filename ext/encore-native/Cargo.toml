@@ -1,12 +1,24 @@
 [package]
 name = "encore-native"
+description = "encore's logic in Rust: modules and classes for its TSX. No UI (that is encore-ui)."
 version = "0.1.0"
 edition = "2024"
 publish = false
 
 [workspace]
 
+[lib]
+path = "src/lib.rs"
+
+# Keep the nsh-* versions at the `nsh` CLI's (`nsh --version`).
 [dependencies]
 nsh-core = "0.7.2"
-nsh-base = "0.7.2"
-# Add any crates.io crate here: `cargo add <crate>` in this directory.
+# Any crates.io crate goes here: `cargo add <crate>` in this directory.
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+unreachable_pub = "warn"
+
+[lints.clippy]
+dbg_macro = "warn"

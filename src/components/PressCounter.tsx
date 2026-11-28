@@ -1,5 +1,6 @@
 import { signal, Text } from 'nsh';
-import { Badge, Counter, Format } from 'encore-native';
+import { Counter, Format } from 'encore-native';
+import { Badge } from 'encore-ui';
 
 const counter = new Counter();
 

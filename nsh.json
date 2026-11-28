@@ -9,6 +9,9 @@
     },
     "nsh-longbridge": {
       "github": "longbridge/nsh-longbridge"
+    },
+    "encore-ui": {
+      "path": "ext/encore-ui"
     }
   }
 }

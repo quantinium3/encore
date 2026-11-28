@@ -1,0 +1,12 @@
+[package]
+name = "encore-native"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+nsh-core = "0.7.2"
+nsh-base = "0.7.2"
+# Add any crates.io crate here: `cargo add <crate>` in this directory.

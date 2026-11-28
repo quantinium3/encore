@@ -1,0 +1,11 @@
+{
+  "name": "encore",
+  "id": "com.example.encore",
+  "version": "1.0.0",
+  "build": 1,
+  "dependencies": {
+    "encore-native": {
+      "path": "ext/encore-native"
+    }
+  }
+}
